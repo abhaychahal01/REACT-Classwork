@@ -6,6 +6,8 @@ import {  Logged } from './Logged.jsx';
 import { Notification } from './Notification.jsx';
 import { ProductList } from './ProductList.jsx';
 import { Custombtn } from './Custombtn.jsx';
+import { Counter } from './Counter.jsx';
+
 
 function App() {
   return (
@@ -19,6 +21,7 @@ function App() {
     <ProductList/>
     <Custombtn text="Like"/>
     <Custombtn text="Subscribe"/>
+    <Counter name=""/>
      
     </>
   )
